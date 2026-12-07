@@ -7,6 +7,18 @@ packages:
   gitUrl: https://github.com/prabhakaribm
   gitUsername: prabhakaribm
   gitBranch: main
+- name: DADA_GlobalVariable1
+  gitServerName: SIQAGitHubTest_shared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
+services:
+- serviceName: project.siqagitpro7dec.streaming.connections:EmbeddedStreaming
+  packages:
+  - name: SIQAGitPro7DecProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool

@@ -1,0 +1,10 @@
+version: "1.0"
+projectName: SIQAGitPro7DecProject
+runtimes:
+- runtimeAlias: SIQAERT7Dec
+  assets:
+  - name: wf180
+    type: workflow
+    uid: fl942a04b70cfe4b35b10364342d870a51
+    stepId: a0
+    reference: SIQA_TimeoutTest:delayfor180Sec

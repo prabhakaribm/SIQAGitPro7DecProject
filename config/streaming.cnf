@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<IDataXMLCoder version="1.0">
+  <record javaclass="com.wm.data.ISMemDataImpl">
+    <array name="StreamingConfiguration" type="record" depth="1">
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">SIQAGitPro7DecProject_project.siqagitpro7dec.streaming.connections:EmbeddedStreaming</value>
+        <value name="description">This is the default embedded streaming account</value>
+        <value name="package">SIQAGitPro7DecProject</value>
+        <value name="type">Embedded Streaming</value>
+        <value name="clientId">EMa3821967b8c8481aa6cfd924bb02f71e</value>
+        <value name="enabled">false</value>
+        <value name="other_properties"></value>
+        <value name="dynamic_properties">embeddedkafka.base.url=https://test776060.es.eem.apps.a-vir-r3.ems.ipaas.test.automation.ibm.com
+embeddedkafka.mcsp.token.url=https://placeholder.invalid/ems-token</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
+    </array>
+  </record>
+</IDataXMLCoder>

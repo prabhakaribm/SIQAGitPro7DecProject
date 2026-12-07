@@ -8,3 +8,7 @@ runtimes:
     uid: fl942a04b70cfe4b35b10364342d870a51
     stepId: a0
     reference: SIQA_TimeoutTest:delayfor180Sec
+  - name: fld_111748608_stage00.projects.fl1fc9da064a33437c82134dae16800fce.integrations:csFLOW
+    type: flow
+    stepId: /0
+    reference: fld_111748608_stage00.projects.fl1fc9da064a33437c82134dae16800fce.WmPackageServiceProvider.SIQACloudStreamsTests:connetorOperations

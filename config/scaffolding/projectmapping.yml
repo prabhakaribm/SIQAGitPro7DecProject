@@ -12,3 +12,7 @@ runtimes:
     type: flow
     stepId: /0
     reference: fld_111748608_stage00.projects.fl1fc9da064a33437c82134dae16800fce.WmPackageServiceProvider.SIQACloudStreamsTests:connetorOperations
+- runtimeAlias: SiqaERT8Dec
+  assets:
+  - name: SIQACloudStreamsTests.SIQACloudStreamsTests:SalesforceCRM51
+    type: connection

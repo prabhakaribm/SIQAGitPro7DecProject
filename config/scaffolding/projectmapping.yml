@@ -16,3 +16,8 @@ runtimes:
   assets:
   - name: SIQACloudStreamsTests.SIQACloudStreamsTests:SalesforceCRM51
     type: connection
+  - name: delay180
+    type: workflow
+    uid: fl0fc6f09a9e594c1aa36e98d9f7d24128
+    stepId: a0
+    reference: SIQA_TimeoutTest:delayfor180Sec

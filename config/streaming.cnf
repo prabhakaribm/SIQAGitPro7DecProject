@@ -18,6 +18,22 @@ embeddedkafka.mcsp.token.url=https://placeholder.invalid/ems-token</value>
         <value name="keystoreAlias"></value>
         <value name="keystoreKeyAlias"></value>
       </record>
+      <record javaclass="com.wm.data.ISMemDataImpl">
+        <value name="name">SIQAGitPro7DecProject_project.siqagitpro7dec.streaming.connections:EmbeddedMessaging</value>
+        <value name="description">This is the default embedded messaging account</value>
+        <value name="package">SIQAGitPro7DecProject</value>
+        <value name="type">Universal Messaging</value>
+        <value name="clientId">EMefc92a0fc67d42288c741095d7173c02</value>
+        <value name="enabled">false</value>
+        <value name="other_properties">streaming.connection.factory=embeddedMessaging</value>
+        <value name="dynamic_properties">jms.username=admin
+jms.password=*****
+um.server.url=nhp://stage00-dev3310027-um-0.int-dev3310027.svc.cluster.local:9000/</value>
+        <value name="securityProtocol"></value>
+        <value name="truststoreAlias"></value>
+        <value name="keystoreAlias"></value>
+        <value name="keystoreKeyAlias"></value>
+      </record>
     </array>
   </record>
 </IDataXMLCoder>

@@ -21,3 +21,5 @@ runtimes:
     uid: fl0fc6f09a9e594c1aa36e98d9f7d24128
     stepId: a0
     reference: SIQA_TimeoutTest:delayfor180Sec
+  - name: SIQAGitPro7DecProject.project.siqagitpro7dec.eventtriggers:TrgTest
+    type: trigger

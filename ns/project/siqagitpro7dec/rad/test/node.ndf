@@ -10,12 +10,13 @@
       <number name="createdDate" type="Long">1796725772474</number>
       <value name="lastModifiedBy">Prabhakar Kamate</value>
       <value name="lastModifiedByUserId">5801b40242044537b04c3ec723014730</value>
-      <number name="lastModifiedDate" type="Long">1796725772474</number>
+      <number name="lastModifiedDate" type="Long">1796725796279</number>
     </record>
     <value name="createdBy">Prabhakar.SureshKamate@ibm.com</value>
     <value name="createdDate">2026-12-08T10:29:32.463270981Z</value>
     <value name="modifiedBy">Prabhakar.SureshKamate@ibm.com</value>
-    <value name="lastModifiedDate">2026-12-08T10:29:32.527641217Z</value>
+    <value name="lastModifiedDate">2026-12-08T10:29:56.369278774Z</value>
+    <value name="isPrivate">false</value>
   </record>
   <value name="is_public">true</value>
   <null name="sourceUri"/>
@@ -46,7 +47,24 @@
     </record>
   </record>
   <record name="restDefinitions" javaclass="com.wm.util.Values">  </record>
-  <record name="restResources" javaclass="com.wm.util.Values">  </record>
+  <record name="restResources" javaclass="com.wm.util.Values">    <record name="/cdt" javaclass="com.wm.util.Values">      <value name="nsName">project.siqagitpro7dec.rad.test_.resources:test_resource</value>
+      <value name="path">/cdt</value>
+      <null name="suffix"/>
+      <record name="operations" javaclass="com.wm.util.Values">        <record name="POST" javaclass="com.wm.util.Values">          <value name="operationType">POST</value>
+          <value name="nsName">/cdt_POST</value>
+          <record name="responses" javaclass="com.wm.util.Values">            <record name="200" javaclass="com.wm.util.Values">              <value name="statusCode">200</value>
+              <value name="description">OK</value>
+              <Boolean name="returnOutput">true</Boolean>
+            </record>
+            <record name="401" javaclass="com.wm.util.Values">              <value name="statusCode">401</value>
+              <value name="description">Access Denied</value>
+              <Boolean name="returnOutput">false</Boolean>
+            </record>
+          </record>
+        </record>
+      </record>
+    </record>
+  </record>
   <Boolean name="matchRequestResponsePayloadWithRad">true</Boolean>
   <null name="radSource"/>
   <value name="radVersion">1.0</value>
@@ -55,6 +73,9 @@
   <array name="generatedServices" type="record" depth="1">
   </array>
   <array name="generatedRestResources" type="record" depth="1">
+  </array>
+  <array name="resourceNodeNSNames" type="value" depth="1">
+    <value>project.siqagitpro7dec.rad.test_.resources:test_resource</value>
   </array>
   <Boolean name="addRootElementToResponse">true</Boolean>
 </Values>

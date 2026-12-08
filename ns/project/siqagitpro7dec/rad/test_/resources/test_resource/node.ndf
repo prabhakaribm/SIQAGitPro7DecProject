@@ -8,7 +8,7 @@
   <record name="node_hints" javaclass="com.wm.util.Values">    <value name="createdBy">Prabhakar.SureshKamate@ibm.com</value>
     <value name="modifiedBy">Prabhakar.SureshKamate@ibm.com</value>
     <value name="createdDate">2026-12-08T10:29:32.449083265Z</value>
-    <value name="lastModifiedDate">2026-12-08T10:30:02.588937110Z</value>
+    <value name="lastModifiedDate">2026-12-08T10:30:06.866691450Z</value>
   </record>
   <value name="is_public">false</value>
   <record name="restResource" javaclass="com.wm.util.Values">    <value name="resourceName">test_resource</value>

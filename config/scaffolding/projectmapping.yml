@@ -23,3 +23,10 @@ runtimes:
     reference: SIQA_TimeoutTest:delayfor180Sec
   - name: SIQAGitPro7DecProject.project.siqagitpro7dec.eventtriggers:TrgTest
     type: trigger
+- runtimeAlias: vrtTEst
+  assets:
+  - name: VRTWF
+    type: workflow
+    uid: fl3fd3ac4fceed48778953bb09c8a34a19
+    stepId: a0
+    reference: project.siqagitpro7dec.integrations:GVTest

@@ -12,6 +12,13 @@ runtimes:
     type: flow
     stepId: /0
     reference: fld_111748608_stage00.projects.fl1fc9da064a33437c82134dae16800fce.WmPackageServiceProvider.SIQACloudStreamsTests:connetorOperations
+- runtimeAlias: siqaert15dec
+  assets:
+  - name: delay180
+    type: workflow
+    uid: fl1b6d9da11c4d4012840417f610b90cb1
+    stepId: a0
+    reference: SIQA_TimeoutTest:delayfor180Sec
 - runtimeAlias: SiqaERT8Dec
   assets:
   - name: SIQACloudStreamsTests.SIQACloudStreamsTests:SalesforceCRM51

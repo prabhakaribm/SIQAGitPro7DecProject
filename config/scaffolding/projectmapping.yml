@@ -12,6 +12,13 @@ runtimes:
     type: flow
     stepId: /0
     reference: fld_111748608_stage00.projects.fl1fc9da064a33437c82134dae16800fce.WmPackageServiceProvider.SIQACloudStreamsTests:connetorOperations
+- runtimeAlias: demoVRT
+  assets:
+  - name: Untitled Workflow
+    type: workflow
+    uid: fla75b40b157a74a46abacaffe73d33d80
+    stepId: a0
+    reference: project.siqagitpro7dec.integrations:GVTest
 - runtimeAlias: SiqaERT8Dec
   assets:
   - name: SIQACloudStreamsTests.SIQACloudStreamsTests:SalesforceCRM51

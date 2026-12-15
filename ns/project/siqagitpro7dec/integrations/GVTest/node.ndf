@@ -42,7 +42,7 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">    <value name="lastModifiedBy">Prabhakar.SureshKamate@ibm.com</value>
-    <value name="lastModifiedDate">2026-12-08T10:58:05.950120440Z</value>
+    <value name="lastModifiedDate">2026-12-15T08:59:52.670728033Z</value>
     <value name="displayName">GVTest</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">      <record name="/0" javaclass="com.wm.util.Values">        <null name="name"/>
@@ -52,10 +52,10 @@
           <null name="services"/>
         </record>
         <Boolean name="isProjectPackage">false</Boolean>
-        <record name="selectedRuntime" javaclass="com.wm.util.Values">          <value name="agentName">vrtTEst</value>
-          <value name="displayName">vrtTEst</value>
+        <record name="selectedRuntime" javaclass="com.wm.util.Values">          <value name="agentName">CloudDesigntime</value>
+          <value name="displayName">Cloud Designtime</value>
           <value name="agentGroup">default</value>
-          <value name="executionPlaneType">onprem</value>
+          <value name="executionPlaneType">cloud</value>
         </record>
         <Boolean name="xmlMapsetSupported">true</Boolean>
         <record name="serviceName" javaclass="com.wm.util.Values">          <value name="description">readGlobalvariable</value>

@@ -11,9 +11,9 @@
 
 <Values version="2.0">
   <record name="xml" javaclass="com.wm.util.Values">    <value name="agentGroup">default</value>
-    <value name="agentName">vrtTEst</value>
-    <value name="displayName">vrtTEst</value>
-    <value name="executionPlaneType">onprem</value>
+    <value name="agentName">CloudDesigntime</value>
+    <value name="displayName">Cloud Designtime</value>
+    <value name="executionPlaneType">cloud</value>
     <Boolean name="isAsync">false</Boolean>
     <number name="ttl" type="Long">120</number>
   </record>
@@ -118,7 +118,7 @@
   <DATA ENCODING="XMLValues" I18N="true">
 
 <Values version="2.0">
-  <value name="xml">vrtTEst</value>
+  <value name="xml">CloudDesigntime</value>
 </Values>
 </DATA>
 </MAPSET>
